@@ -1,5 +1,5 @@
 {
-  "name": "claude-context-audit",
+  "name": "claude-context-audit-auto-dev",
   "description": "Audit your Claude Code setup for token waste and context bloat. Scans MCP servers, CLAUDE.md rules, skills, settings, and permissions, then returns a health score with specific fixes.",
   "version": "0.1.0",
   "author": {
